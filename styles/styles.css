@@ -1,0 +1,104 @@
+* {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+body {
+    margin: 0;
+}
+
+h1 {
+    font-family: "Greek Freak";
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+button {
+    background-color: blueviolet;
+    border: none;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+.header-container nav ul{
+    display: flex;
+    gap: 16px;
+    list-style: none;
+}
+
+.header-container nav ul a {
+    text-decoration: none;
+    color: rgb(183, 120, 247);
+}
+.header-container nav ul a:hover {
+    text-decoration: underline;
+    color: rgb(220, 186, 254);
+}
+
+.header-container {
+    background-color: #111;
+    color: #fff;
+    display: flex;
+    justify-content:space-between;
+    padding: 8px 16px;
+
+}
+
+.main-container {
+    margin: 16px;
+}
+
+.main-section{
+    background-image: url("../assets/aurora\ flashera.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+     color: rgb(183, 120, 247);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - 55px);
+    width: 100vw;
+}
+
+.main-section h1 {
+    background-color: #111;
+}
+
+.card-container {
+    display: flex;
+    gap: 16px;
+}
+.card {
+    background-color: #d1d1d1;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: px;
+    width: 33%;
+}
+
+.card:hover {
+    cursor: pointer;
+    background-color: #fffdfd;
+    box-shadow: 0 4px 4px 4px #11111160;
+}
+
+.card img {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    width: 100%;
+    ;
+}
+
+.card-content {
+ padding: 16px;
+}
+
+.card-title {
+    font-family: "Momo Signature", 'Gill Sans'
+}
+
+.card-button-container {
+    display: flex;
+    justify-content: end;
+}
